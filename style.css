@@ -1,0 +1,26 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 1rem;
+}
+main {
+    display: flex;
+    gap: 1rem;
+    flex-direction: column;
+}
+article {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    color: yellow;
+    background-color: red;
+    padding: 1rem;
+}
+@media screen and (min-width: 600px) {
+    main {
+        flex-direction: row;
+    }
+}
